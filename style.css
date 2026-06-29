@@ -52,11 +52,13 @@ background-image: url("home.png");
 
 .hero h1{
 font-size:60px;
+color:#fff;
 }
 
 .hero p{
 font-size:22px;
 margin:20px 0;
+color:#fff;
 }
 
 .btn{
