@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nagarajan | Graphic Designer</title>
   <link rel="stylesheet" href="style.css">
+  
 </head>
 <body>
 
@@ -95,27 +96,32 @@
     <div class="gallery">
 
       <div class="project">
-        <img src="A.png">
+      
+        <img src="A.png" class="zoom-img">
         <h4>Wedding Invitation</h4>
       </div>
 
       <div class="project">
-        <img src="D.png">
+       
+        <img src="D.png" class="zoom-img">
         <h4>Flex Banner</h4>
       </div>
 
       <div class="project">
-        <img src="C.png">
+       
+        <img src="C.png" class="zoom-img">
         <h4>CorelDRAW Design</h4>
       </div>
 
       <div class="project">
-        <img src="B.png">
+       
+        <img src="B.png" class="zoom-img">
         <h4>Canva Design</h4>
       </div>
 
       <div class="project">
-        <img src="E.png">
+      
+        <img src="E.png" class="zoom-img">
         <h4>Product Catalogue</h4>
       </div>
 
@@ -130,7 +136,7 @@
     <h2>Contact Me</h2>
 
     <p>
-      <img src="gmail.png" width="15px" height="15px"/>  nagarajandesigner36@gmail.com
+      <img src="gmail.png" width="15px" height="15px"/>  <a href="mailto:nagarajandesigner36@gmail.com">nagarajandesigner36@gmail.com</a>
     </p>
 
     <a
@@ -149,7 +155,14 @@
   </p>
 </footer>
 
-<script src="script.js"></script>
+<script src="script.js" defer></script>
+
+<!-- Image Popup -->
+<div id="imagePopup" class="popup">
+  <span class="close">&times;</span>
+  <img class="popup-content" id="popupImg">
+</div>
+
 
 </body>
 </html>
